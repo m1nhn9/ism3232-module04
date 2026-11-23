@@ -1,24 +1,29 @@
-# Module 4: Python Programming Foundations
+# Module 4: Python Programming
 
-This module groups the programming labs from Weeks 5–8 with their tests and
-generated data.
+Weeks 5–6 cover variables, calculations, input, loops, and dictionaries.
 
-| Week | Topic | Main files |
-| --- | --- | --- |
-| 5 | Variables, types, and operators | `week5_lab.py` |
-| 6 | Conditionals, loops, and dictionaries | `week6_lab.py`, `data/week6_summary.txt` |
-| 7 | Functions, modules, and pytest | `business_rules.py`, `main.py` |
-| 8 | Debugging and reflection | `week8_buggy.py`, `debug_log.md` |
+- `week5_lab.py`: purchase-request calculations and an interactive quantity prompt.
+- `week6_lab.py`: pending-expense processing and `data/week6_summary.txt`.
+- `tests/`: the Week 5 and Week 6 tests.
 
 ## Run
 
-From the repository root:
+From this repository folder:
 
 ```sh
-python -m module04_programming.main
-python module04_programming/week6_lab.py
-python module04_programming/week8_buggy.py
-pytest -v module04_programming/tests
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python3 week5_lab.py
+python3 week6_lab.py
+ruff format . && ruff check . && pytest -v
 ```
 
-`week5_lab.py` is interactive and asks for a new quantity.
+Weeks 7–8 are in [ism3232-module05](https://github.com/m1nhn9/ism3232-module05).
+
+## Import history
+
+Imported from the combined ISM3232 coursework repository. Relevant lab commits
+retain their original messages and authors; commit IDs changed during extraction.
+Imports and test paths were adjusted for this standalone repository.
+The combined repository remains the original archive.

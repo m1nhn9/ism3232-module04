@@ -2,7 +2,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from module04_programming.week6_lab import HIGH, LIMIT, process_records, records
+from week6_lab import HIGH, LIMIT, process_records, records
 
 
 def test_accumulator():
